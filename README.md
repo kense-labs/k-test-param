@@ -1,6 +1,6 @@
 # k-test-param
 
-K0849 · 参数化用例 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0849 · 参数化用例 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 参数化测试用例笛卡尔积展开器，校验每个参数轴非空并在用例总数超出预算上限时拒绝组合爆炸。
 
@@ -11,7 +11,7 @@ K0849 · 参数化用例 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_param;`：
 
 ```sh
-k add kense-labs/k-test-param --version "^0.1.0"
+k add kense-labs/k-test-param --version "^0.1.1"
 k lock
 k audit
 ```
