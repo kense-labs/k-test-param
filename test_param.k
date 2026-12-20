@@ -1,7 +1,7 @@
 namespace test_param;
 
 import std;
-import .internal.core;
+import .internal.test_param_core;
 
 struct ParamPlan {
     ok:          bool = false,
@@ -20,7 +20,7 @@ fn expand_cases(axis_a: i64, axis_b: i64, max_cases: i64) -> ParamPlan {
     if axis_a <= 0 || axis_b <= 0 || max_cases <= 0 {
         return ParamPlan { ok: false, rc: 1, total_cases: 0 };
     }
-    let total = core::checked_product(axis_a, axis_b);
+    let total = test_param_core::checked_product(axis_a, axis_b);
     if total > max_cases {
         return ParamPlan { ok: false, rc: 2, total_cases: total };
     }
