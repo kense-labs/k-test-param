@@ -11,5 +11,6 @@ fn main() {
 
     let empty = test_param::expand_cases(0, 4, 16);
     assert(!empty.ok && empty.rc == 1);
+    assert(test_param::param_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
