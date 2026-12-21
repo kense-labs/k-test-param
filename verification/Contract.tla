@@ -1,17 +1,17 @@
 ---- MODULE Contract ----
-\* sync: d64dacbcbac3a619897cf9fccab7f242ff79a9a4
+\* sync: 42a54bf838aa187e7359a28c741b74e396674f64
 EXTENDS Naturals
 CONSTANT Cases
-\* anchor sample: verification/model.k:5@d64dacb
-\* anchor accepted: verification/model.k:5@d64dacb
-\* anchor post: verification/model.k:5@d64dacb
+\* anchor sample: verification/model.k:5@42a54bf
+\* anchor accepted: verification/model.k:5@42a54bf
+\* anchor post: verification/model.k:5@42a54bf
 VARIABLES sample, accepted, post
 vars == <<sample, accepted, post>>
 Expected == {11,12,13,14,15,16,19,20,21,22,24,27,28,30,32}
 Observed == {11,12,13,14,15,16,19,20,21,22,24,27,28,30,32}
 PostOK == {1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32}
 Init == /\ sample = 0 /\ accepted = FALSE /\ post = TRUE
-\* anchor Evaluate: verification/model.k:5@d64dacb
+\* anchor Evaluate: verification/model.k:5@42a54bf
 Evaluate == /\ sample = 0
             /\ \E i \in 1..Cases :
                 /\ sample' = i
